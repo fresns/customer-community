@@ -6,8 +6,8 @@
     "keywords": ["fresns"],
     "require": {
         "php": "^8.3",
-        "laravel/framework": "^13.42",
-        "laravel/tinker": "^3.1",
+        "laravel/framework": "^13.45",
+        "laravel/tinker": "^3.2",
         "mcamara/laravel-localization": "^2.4"
     },
     "require-dev": {},
