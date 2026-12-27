@@ -8,7 +8,7 @@
     <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
         <div class="container">
             <div class="navbar-brand d-flex align-items-center">
-                <img src="https://assets.fresns.com/images/icons/fresns.png" alt="Fresns" width="36" height="36">
+                <img src="https://assets.fresns.org/images/icons/fresns.png" alt="Fresns" width="36" height="36">
                 <span class="fs-2 fw-semibold fs-title me-1 ms-2">Fresns</span>
 
                 {{-- <button class="btn btn-warning btn-sm dropdown-toggle ms-2 mt-1 animate__animated animate__bounce" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavigator" aria-controls="offcanvasNavigator">{{ __('fresns.solution_community_text') }}</button> --}}
@@ -241,19 +241,19 @@
                         <p class="fs-5">{{ __('fresns.community_examples_description') }}</p>
                     </div>
                     <div class="mt-0 mt-md-5">
-                        <p><img src="https://assets.fresns.com/images/wikis/previews/ForumQ.png" alt="Amazon" class="img-fluid border rounded"></p>
+                        <p><img src="https://assets.fresns.org/images/wikis/previews/ForumQ.png" alt="Amazon" class="img-fluid border rounded"></p>
                         <p class="mb-2 text-warning-emphasis"><i class="bi bi-dash-lg"></i> Support Forum</p>
                         <p>{{ __('fresns.community_examples_forum_description') }}</p>
                     </div>
                 </div>
                 <div class="col-md-6 p-3 p-md-5">
                     <div class="mb-5">
-                        <p><img src="https://assets.fresns.com/images/wikis/previews/Moments.png" alt="Shopee Lazada" class="img-fluid border rounded"></p>
+                        <p><img src="https://assets.fresns.org/images/wikis/previews/Moments.png" alt="Shopee Lazada" class="img-fluid border rounded"></p>
                         <p class="mb-2 text-danger-emphasis"><i class="bi bi-dash-lg"></i> Social Network</p>
                         <p>{{ __('fresns.community_examples_social_description') }}</p>
                     </div>
                     <div class="pt-0 pt-md-5">
-                        <p><img src="https://assets.fresns.com/images/wikis/previews/ForumX.png" alt="China E-commerce" class="img-fluid border rounded"></p>
+                        <p><img src="https://assets.fresns.org/images/wikis/previews/ForumX.png" alt="China E-commerce" class="img-fluid border rounded"></p>
                         <p class="mb-2 text-info-emphasis"><i class="bi bi-dash-lg"></i> BBS</p>
                         <p>{{ __('fresns.community_examples_bbs_description') }}</p>
                     </div>
